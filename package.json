@@ -1,0 +1,6 @@
+{
+  "name": "molecular-challenge",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node start_assessment.js"
+  }
