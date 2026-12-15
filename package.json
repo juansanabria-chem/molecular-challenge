@@ -4,3 +4,4 @@
   "scripts": {
     "start": "node start_assessment.js"
   }
+}
